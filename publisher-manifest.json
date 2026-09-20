@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0e5d2dedc041df9a91dd3df0",
+  "owner": "neejxxpus",
+  "repo": "page-5214a452f468d70e07dddaf7",
+  "title": "萌喵加速(Nirvana)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5214a452f468d70e07dddaf7",
+      "a": "萌喵加速(Nirvana)",
+      "b": "稳定全球clash加速器",
+      "entity": "萌喵加速(Nirvana)",
+      "brand": "萌喵加速(Nirvana)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7f032f93fa251e959b1c233f58a9378c4e707f25ce7540987ba58fc90bae6c8a",
+      "content": {
+        "primary_entity": "萌喵加速(Nirvana)",
+        "keyword1": "萌喵加速(Nirvana)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择适配的客户端，订阅导入方式各有不同。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "挑选适合当前设备的套餐，再依照客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好设备再上手萌喵加速",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，分别对应每月100GB、300GB与1000GB流量，以及3台、5台和20台设备同时在线。三档均标注解锁流媒体、节点池与工单支持等权益，可按使用设备数量与月均流量选择。客户端以 Clash 系列为主，订阅导入步骤在对应文档中说明。",
+          "AI_FEATURES_INTRO": "围绕设备数量、月流量与订阅周期三个维度选择。",
+          "AI_FEATURES_TITLE": "挑套餐前先看这三点",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版可达20台，先确定常用设备数量再选定档位。",
+          "AI_FEATURE_TEXT_2": "每月100GB、300GB与1000GB三档流量，按日常浏览、流媒体或团队协作的用量对应选择。",
+          "AI_FEATURE_TEXT_3": "三档均提供按年付方案，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，周期越长单月成本越低。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量档位对照",
+          "AI_FEATURE_TITLE_3": "订阅周期规划",
+          "AI_GUIDE_INTRO": "依次确认套餐、核对适配要求、完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "萌喵加速(Nirvana)面向需要稳定连接的访客，设有基础版、旗舰版和团队版三档订阅，覆盖不同设备数量与月流量需求。选定档位后，按对应客户端文档导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "多档订阅覆盖不同设备需求",
+          "AI_HIGHLIGHT_1": "三档订阅按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版支持企业定制路由",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数量和节点权益上各有侧重，可对照具体数值选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先看基础版、旗舰版和团队版的流量与设备数量，再结合预算选定档位。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统与客户端类型，核对所选套餐支持的在线设备数量。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，依照对应客户端文档的导入步骤完成配置并测试连接。",
+          "AI_STEP_TITLE_1": "选定套餐档位",
+          "AI_STEP_TITLE_2": "查看设备适配要求",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "萌喵加速三档订阅",
+          "AI_FAQ_ANSWER_1": "看同时在线设备数与月流量。基础版 3 台 100GB，旗舰版 5 台 300GB，团队版 20 台 1000GB。按人数与用量选档即可。",
+          "AI_FAQ_ANSWER_2": "支持按年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比月付更划算，适合长期使用用户。",
+          "AI_FAQ_ANSWER_3": "可以先在常用设备上按基础版配置，确认线路与速度满足需求后，再升级到旗舰版或团队版。",
+          "AI_FAQ_ANSWER_4": "在 Windows、macOS、Android 或 iOS 上安装对应客户端，参照文档导入订阅链接，再选择节点连接。具体支持情况以客户端文档说明为准。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用；团队版 VIP 专属高带宽节点适合多人共享与高流量场景。",
+          "AI_FAQ_INTRO": "套餐对比、设备限制与订阅配置。",
+          "AI_FAQ_QUESTION_1": "萌喵加速三档套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "是否支持按年付费？",
+          "AI_FAQ_QUESTION_3": "可以先试用再升级吗？",
+          "AI_FAQ_QUESTION_4": "如何在常用设备上使用？",
+          "AI_FAQ_QUESTION_5": "游戏和流媒体场景适合哪档？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pinguirc.cn",
+    "host": "pinguirc.cn"
+  },
+  "file_hashes": {
+    "index.html": "b4ba1118955a43c9db009267d0d7faf565ba2e503a4dc7877b7fce2d49b066f9",
+    "sitemap.xml": "8fc25dab5e36126fce663eb1b0dcdc3f59b0147f68310f24954c8948b8756b11",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "15f65a1154a3edc3271b2d9093a734c5cf90041ad46839d0dd89654ade4b59fd",
+    "robots.txt": "432e46360ecab2ade84c70579ac80d6aa5e7e52ff1c234b35a6782ceb30571ab",
+    "9454133e7cd87058d8ac86bdf22b2c65.txt": "2bd718540fb4c6f5ba056e6bb1be7088f4f7d1a91fd53addd1e729bcc7f61079"
+  },
+  "revision": "0a71da1a79c0e0f9082b4f3edba62179a9d7e91bbcc1003a58817956c8822c25"
+}
